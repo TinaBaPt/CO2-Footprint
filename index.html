@@ -1,25 +1,26 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
   <head>
-    <meta charset="UTF8"/>
-    <meta name="viewpoint" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>CO2-Footprint</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3/dist/css/bootstrap.min.css">
     <style type="text/css">
         header {background-color: aquamarine;}
         header nav ul {text-align: right;}
         header nav ul li {display: inline;}
-        main {display flex;}
+        main {display: flex;}
         main nav { width: 40%; float: left; background-color:antiquewhite}
         main div#content {width: 60%; float: left; background-color: #aaf}
         footer {clear: both; background-color: aquamarine;}
         footer nav ul {text-align: center;}
         footer nav ul li {display: inline;}
     </style>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3/dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="styles.css">
-    <img src="logo.svg" alt="Logo CO2-Footprint" class="logo">
+    <link rel="stylesheet" href="CSS/styles.css">
   </head>
-  <header>
+  <body>
+    <header>
+      <img src="logo.svg" alt="Logo CO2-Footprint" class="logo">
     <nav>
       <ul>
         <li>
@@ -34,40 +35,52 @@ href="https://www.facebook.com/CO2-Footprint">Facebook</a></li>
         <li><a href="contact.html">Kontakt</a></li>
       </ul>
     </nav>
-  </header>
-  <body>
-    <h1>C02-Emissionen</h1>
-    <h2>Diese Website befasst sich mit dem CO2-Emissionen verschiedener Länder und Unternehmen</h2>
+   </header>
+    <h1>CO2-Emissionen</h1>
+    <h2>Diese Website befasst sich mit den CO2-Emissionen verschiedener Länder und Unternehmen</h2>
     <p>
         Es wird ersichtlich werden, 
         welche Länder und welche Unternehmen weltweit am meisten CO2 emittieren. 
     </p>
     <p>
-        Es 
+         
     </p>
-    <table>
-  <thead>
-    <tr>
-      <th>Leistung</th>
-      <th>Einzelpreis</th>
-    </tr>
-  </thead>
+    <table class="table"> 
+      <caption>CO2-Ausstoß (Mio. t)</caption>
+    <thead>
+      <tr>
+      <th>Name</th>
+      <th>Art</th>
+      <th>Land/Sitz</th>
+      <th>CO2-Ausstoß</th>
+      <th>Jahr</th>
+      </tr>
+    </thead>
   <tbody>
     <tr>
-      <td>Stundensatz Beratung</td>
-      <td>&euro; 100,--</td>
+      <td>Deutschland</td>
+      <td>Land</td>
+      <td>DE</td>
+      <td>350</td>
+      <td>2025</td>
     </tr>
     <tr>
-      <td>Tagessatz Beratung</td>
-      <td>&euro; 600,--</td>
+      <td>BASF</td>
+      <td>Unternehmen</td>
+      <td>DE</td>
+      <td>750</td>
+      <td>2025</td>
     </tr>
     <tr>
-      <td>Homepage Baukasten pro Monat</td>
-      <td>&euro; 1.000,--</td>
+      <td>Homage Inc.</td>
+      <td>Unternehmen</td>
+      <td>FR</td>
+      <td>375</td>
+      <td>2025</td>
     </tr>
+
   </tbody>
 </table>
-  </body>
 <footer>
   <nav>
     <ul>
@@ -76,4 +89,5 @@ href="https://www.facebook.com/CO2-Footprint">Facebook</a></li>
     </ul>
   </nav>
 </footer>
+</body>
 </html>
