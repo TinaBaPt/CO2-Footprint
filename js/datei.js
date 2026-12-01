@@ -4,17 +4,18 @@ async function ladeDaten() {
         alledaten = await fetch("data/emissions.json");
         if (!alledaten.ok) throw new Error("Status " + alledaten.status);
         alledaten = await alledaten.json();
-        zeigeTabelle();
+        zeigeTabelle(alledaten);
         console.log(alledaten);
     }   catch (fehler) {
         console.error("Laden fehlgeschlagen:", fehler); 
     }
 }
 ladeDaten();
-function zeigeTabelle() {
+function zeigeTabelle(liste) {
     const tabellenkoerper = document.getElementById("tablebody");
 
-    for (const eintrag of alledaten) {
+    tabellenkoerper.textContent ="";
+    for (const eintrag of liste) {
         const zeile = document.createElement("tr");
 
         const zelleCountry = document.createElement("td");
@@ -40,4 +41,16 @@ function zeigeTabelle() {
         tabellenkoerper.appendChild(zeile);
     }
 }
+const filterFeld = document.getElementById("tabellenSuche");
+
+filterFeld.addEventListener("input", function () { 
     
+    const suchtext = filterFeld.value.toLowerCase();
+    const treffer = alledaten.filter(function(eintrag) {
+        return eintrag.country.toLowerCase().includes(suchtext) ||
+                eintrag.company.toLowerCase().includes(suchtext);
+});
+  zeigeTabelle(treffer);
+    console.log(treffer);
+    console.log ("Eingabe:", filterFeld.value);
+});
