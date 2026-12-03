@@ -51,6 +51,23 @@ filterFeld.addEventListener("input", function () {
                 eintrag.company.toLowerCase().includes(suchtext);
 });
   zeigeTabelle(treffer);
+ 
     console.log(treffer);
     console.log ("Eingabe:", filterFeld.value);
 });
+const sortButtonLand = document.getElementById("sortiereLand");
+  
+  sortButtonLand.addEventListener("click", function (){
+    alledaten.sort(function(a, b){
+        return a.country.localeCompare(b.country);
+  });
+  zeigeTabelle(alledaten);
+  });
+  const sortButtonUnternehmen = document.getElementById("sortiereUnternehmen");
+  
+  sortButtonUnternehmen.addEventListener("click", function (){
+    alledaten.sort(function(a, b){
+        return a.company.localeCompare(b.company);
+  });
+  zeigeTabelle(alledaten);
+  });
