@@ -10,7 +10,7 @@
         header nav ul {text-align: right;}
         header nav ul li {display: inline;}
         main {display: flex;}
-        main nav { width: 40%; float: left; background-color:antiquewhite}
+        main nav { width: 10%; float: left; background-color:antiquewhite}
         main div#content {width: 60%; float: left; background-color: #aaf}
         footer {clear: both; background-color: aquamarine;}
         footer nav ul {text-align: center;}
@@ -37,12 +37,24 @@ href="https://www.facebook.com/CO2-Footprint">Facebook</a></li>
       </ul>
     </nav>
    </header>
+    <main>
+      <nav aria-label="Auf dieser Seite">
+        <ul>
+            <li><a href="#Einleitung">Einleitung</a></li>
+            <li><a href="#Tabelle">Tabelle</a></li>
+        </ul>
+      </nav>
+      <div id="content">
+      <section id="Einleitung">
     <h1>CO2-Emissionen</h1>
-    <h2>Diese Website befasst sich mit den CO2-Emissionen verschiedener Länder und Unternehmen</h2>
-    <p>
+     <h2>Diese Website befasst sich mit den CO2-Emissionen verschiedener Länder und Unternehmen</h2>
+      <p>
         Es wird ersichtlich werden, 
         welche Länder und welche Unternehmen weltweit am meisten CO2 emittieren. 
-    </p>
+      </p>
+      </section>
+
+      <section id="Tabelle">
     <label for="tabellenSuche">Filtern:</label>
     <input type="text" id="tabellenSuche" placeholder="z.B. Land und Unternehmen">
     <table class="table"> 
@@ -60,9 +72,12 @@ href="https://www.facebook.com/CO2-Footprint">Facebook</a></li>
       <th>CO2-Ausstoß (Mio. t)</th>
       </tr>
     </thead>
-  <tbody id="tablebody"> 
-  </tbody>
-</table>
+    <tbody id="tablebody"> 
+    </tbody>
+  </table>
+</section>
+</div>
+</main>
 <footer>
   <nav>
     <ul>

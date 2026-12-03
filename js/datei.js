@@ -71,3 +71,9 @@ const sortButtonLand = document.getElementById("sortiereLand");
   });
   zeigeTabelle(alledaten);
   });
+const rtlSprachen = ["ar","he","fa","ur"];
+const sprachcode = navigator.language.slice(0, 2);
+
+if (rtlSprachen.includes(sprachcode)) {
+    document.documentElement.dir = "rtl";
+}
