@@ -43,34 +43,33 @@ function zeigeTabelle(liste) {
 }
 const filterFeld = document.getElementById("tabellenSuche");
 
-filterFeld.addEventListener("input", function () { 
-    
+function aktualisiereTabelle(){
     const suchtext = filterFeld.value.toLowerCase();
-    const treffer = alledaten.filter(function(eintrag) {
+    const treffer = alledaten.filter(function (eintrag) {
         return eintrag.country.toLowerCase().includes(suchtext) ||
                 eintrag.company.toLowerCase().includes(suchtext);
-});
-  zeigeTabelle(treffer);
+    });
+    zeigeTabelle(treffer);
+}
+filterFeld.addEventListener("input", aktualisiereTabelle); 
  
-    console.log(treffer);
-    console.log ("Eingabe:", filterFeld.value);
-});
 const sortButtonLand = document.getElementById("sortiereLand");
   
   sortButtonLand.addEventListener("click", function (){
     alledaten.sort(function(a, b){
         return a.country.localeCompare(b.country);
   });
-  zeigeTabelle(alledaten);
+  aktualisiereTabelle();
   });
-  const sortButtonUnternehmen = document.getElementById("sortiereUnternehmen");
-  
-  sortButtonUnternehmen.addEventListener("click", function (){
-    alledaten.sort(function(a, b){
-        return a.company.localeCompare(b.company);
-  });
-  zeigeTabelle(alledaten);
-  });
+
+const sortButtonUnternehmen = document.getElementById("sortiereUnternehmen");
+
+sortButtonUnternehmen.addEventListener("click", function() {
+    alledaten.sort(function (a, b) {
+        return a.company.localCompare(b.company);
+    });
+    aktualisiereTabelle();
+});
 const rtlSprachen = ["ar","he","fa","ur"];
 const sprachcode = navigator.language.slice(0, 2);
 
