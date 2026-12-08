@@ -6,15 +6,17 @@
     <title>CO2-Footprint</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3/dist/css/bootstrap.min.css">
     <style type="text/css">
-        header {background-color: aquamarine;}
+        header {background-color: ##D8F3DC;}
         header nav ul {text-align: right;}
         header nav ul li {display: inline;}
         main {display: flex;}
-        main nav { width: 10%; float: left; background-color:antiquewhite}
-        main div#content {width: 60%; float: left; background-color: #aaf}
-        footer {clear: both; background-color: aquamarine;}
+        main nav { width: 20%; background-color:#F8F9FA;}
+        main div#content {width: 80%; background-color: #FFFFFF;}
+        footer {background-color: #1B4332;}
         footer nav ul {text-align: center;}
         footer nav ul li {display: inline;}
+        header a {color: #1B4332;}
+        footer a {color: #FFFFFF;}
     </style>
     <link rel="stylesheet" href="CSS/styles.css">
     <script src="js/datei.js" defer></script>
@@ -30,13 +32,13 @@
     </nav>
    </header>
     <main>
-      <nav aria-label="Auf dieser Seite">
+      <nav aria-label="Auf dieser Seite" class="p-3">
         <ul>
             <li><a href="#Einleitung">Einleitung</a></li>
             <li><a href="#Tabelle">Tabelle</a></li>
         </ul>
       </nav>
-      <div id="content">
+      <div id="content" class="p-3">
       <section id="Einleitung">
     <h1>CO2-Emissionen</h1>
      <h2>Diese Website befasst sich mit den CO2-Emissionen verschiedener Länder und Unternehmen</h2>
@@ -47,18 +49,18 @@
       </section>
 
       <section id="Tabelle">
-    <label for="tabellenSuche">Filtern:</label>
-    <input type="text" id="tabellenSuche" placeholder="z.B. Land und Unternehmen">
+    <label for="tabellenSuche" class ="form-label">Filtern:</label>
+    <input type="text" id="tabellenSuche" class="form-control" placeholder="z.B. Land und Unternehmen">
     <div class="table-responsive">
-    <table class="table"> 
+    <table class="table table-striped"> 
       <caption>CO2-Ausstoß (Mio. t)</caption>
     <thead>
       <tr>
       <th>
-        <button type="button" id="sortiereLand">Land</button>
+        <button type="button" id="sortiereLand" class="btn btn-outline-success btn-sm">Land</button>
       </th>
       <th>
-        <button type="button" id="sortiereUnternehmen">Unternehmen</button>
+        <button type="button" id="sortiereUnternehmen" class="btn btn-outline-success btn-sm">Unternehmen</button>
       </th>
       <th>Branche</th>
       <th>Jahr</th>

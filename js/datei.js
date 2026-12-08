@@ -5,7 +5,6 @@ async function ladeDaten() {
         if (!alledaten.ok) throw new Error("Status " + alledaten.status);
         alledaten = await alledaten.json();
         zeigeTabelle(alledaten);
-        console.log(alledaten);
     }   catch (fehler) {
         console.error("Laden fehlgeschlagen:", fehler); 
     }
@@ -66,7 +65,7 @@ const sortButtonUnternehmen = document.getElementById("sortiereUnternehmen");
 
 sortButtonUnternehmen.addEventListener("click", function() {
     alledaten.sort(function (a, b) {
-        return a.company.localCompare(b.company);
+        return a.company.localeCompare(b.company);
     });
     aktualisiereTabelle();
 });
