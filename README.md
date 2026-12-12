@@ -7,8 +7,6 @@ Entstanden als Fallstudie im Kurs IPWA01-01 an der IU Internationalen Hochschule
 
 ## Seite ansehen
 
-Live-Version: [LINK ZU GITHUB PAGES]
-
 Lokal starten: Die Tabelle lädt ihre Daten mit `fetch`. Das funktioniert nur
 über einen Webserver, nicht per Doppelklick auf die `index.html`.
 
