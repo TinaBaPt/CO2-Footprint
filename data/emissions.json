@@ -22,5 +22,15 @@
   { "id": 21, "country": "Frankreich",    "company": "Ciments de Protege",          "sector": "Zement",       "year": 2023, "emissionsMt": 8.6 },
   { "id": 22, "country": "Saudi-Arabien", "company": "Al-Khalii Oil Company",        "sector": "Öl und Gas",   "year": 2024, "emissionsMt": 167.9 },
   { "id": 23, "country": "Saudi-Arabien", "company": "Najid Chemicals",          "sector": "Chemie",       "year": 2025, "emissionsMt": 39.4 },
-  { "id": 24, "country": "Südafrika",     "company": "Highvold Coal & Energy Ltd.",  "sector": "Energie",      "year": 2024, "emissionsMt": 92.1 }
+  { "id": 24, "country": "Südafrika",     "company": "Highvold Coal & Energy Ltd.",  "sector": "Energie",      "year": 2024, "emissionsMt": 92.1 },
+  { "id": 25, "country": "Südafrika",     "company": "Veldora Cement Ltd.",          "sector": "Zement",       "year": 2024, "emissionsMt": 8.7 },
+  { "id": 26, "country": "Deutschland",   "company": "Nationale Gesamtemissionen",   "sector": "–",            "year": 2024, "emissionsMt": 650.0 },
+  { "id": 27, "country": "USA",           "company": "Nationale Gesamtemissionen",   "sector": "–",            "year": 2024, "emissionsMt": 4800.0 },
+  { "id": 28, "country": "China",         "company": "Nationale Gesamtemissionen",   "sector": "–",            "year": 2024, "emissionsMt": 12160.5 },
+  { "id": 29, "country": "Indien",        "company": "Nationale Gesamtemissionen",   "sector": "–",            "year": 2024, "emissionsMt": 3185.4 },
+  { "id": 30, "country": "Japan",         "company": "Nationale Gesamtemissionen",   "sector": "–",            "year": 2024, "emissionsMt": 987.6 },
+  { "id": 31, "country": "Brasilien",     "company": "Nationale Gesamtemissionen",   "sector": "–",            "year": 2024, "emissionsMt": 468.3 },
+  { "id": 32, "country": "Frankreich",    "company": "Nationale Gesamtemissionen",   "sector": "–",            "year": 2024, "emissionsMt": 287.2 },
+  { "id": 33, "country": "Saudi-Arabien", "company": "Nationale Gesamtemissionen",   "sector": "–",            "year": 2024, "emissionsMt": 678.4 },
+  { "id": 34, "country": "Südafrika",     "company": "Nationale Gesamtemissionen",   "sector": "–",            "year": 2024, "emissionsMt": 425.7 }
 ]
